@@ -6,9 +6,9 @@ It promotes a sustainable and collaborative academic environment by enabling res
 🔗https://academic-archive-555.onrender.com
 
 🚀 FEATURES
-🧑‍🎓 Student & Faculty Login / Signup with authentication
+🧑‍🎓 Student / Signup with authentication
 📦 Donate Items (books, stationery, notes, etc.)
-🔍 Browse Donations with search and category filters
+🔍 Browse Donations with search and category filters.
 📊 Dashboard showing site statistics (total users, donations, items shared)
 🌈 Modern UI with a light blue & white color scheme
 🧠 Backend API built with Node.js & Express
